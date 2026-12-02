@@ -6,7 +6,7 @@
 
 Building open-source projects, Minecraft software, backend services, and developer tools.
 
-[![Website](https://img.shields.io/badge/Website-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://toidicakhia.me)
+[![Website](https://img.shields.io/badge/Website-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://toidicakhia.is-a.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toidicakhia)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/user/toidicakhia)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/toidicakhia)
